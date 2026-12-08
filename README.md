@@ -9,7 +9,7 @@ Built for a course project on specification-driven, AI-assisted software constru
 ## Try it
 
 <!-- grove-link -->
-**grove is at:** https://structure-decimal-excluding-fixed.trycloudflare.com
+**grove is at:** https://parameter-sit-path-wed.trycloudflare.com
 <!-- /grove-link -->
 
 The link above is kept up to date while grove is running. The reviewer account (email and password) is given in the course submission on Moodle.
